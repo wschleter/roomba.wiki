@@ -4,6 +4,8 @@ roomba.m
 * joystick example
 * phone example
 * update bot names (or remove)
+* remove debug output
+* add logging
 
 Simulator
 * add display of LEDs
