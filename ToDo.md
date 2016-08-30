@@ -3,6 +3,7 @@ roomba.m
 * show all sensors function
 * joystick example
 * phone example
+* update bot names (or remove)
 
 Simulator
 * add display of LEDs
