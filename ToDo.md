@@ -10,4 +10,7 @@ roomba.m
 Simulator
 * add display of LEDs
 * add better buttons
+* add line width
+* fix loading of maps
+* improve sensor display
 
